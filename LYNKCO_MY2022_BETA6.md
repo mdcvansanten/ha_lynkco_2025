@@ -37,6 +37,10 @@ ha core restart
 - [ ] Controleren of de aanmeldlink ook zichtbaar is in de HA-gebruikersinterface (JSON bevat hem, weergave nog niet bevestigd).
 - [x] Herautorisatie via de bijpassende link is gelukt (gebruiker bevestigd met 'yes! gelukt!!!'); **geen codes of tokens in de checklist vastgelegd**.
 - [ ] Sensoren, laden en dashboard opnieuw gecontroleerd.
+  - [x] Dashboard laadt en toont SOC 5,7%, bereik 5 km, laadstatus ready_to_charge, brandstof 51%, locatie Thuis, vergrendeld (screenshot 28-11-2026). Dit bevestigt niet zelfstandig de actualiteit van alle data of auto-commando's.
+  - [ ] Gele tegel `Entiteit niet gevonden` bij Slim laden: bron-entiteit in dashboard/HA nader identificeren; nog niets aanpassen.
+  - [ ] Exacte SOC entity_id controleren indien nodig; screenshot bevestigt wel dat SOC op dashboard beschikbaar is.
+
   - [x] `sensor.lynk_co_01_charging_status` beschikbaar: `ready_to_charge` (screenshot gebruiker 28-11-2026).
   - [x] `device_tracker.lynk_co_01_location` beschikbaar: `home` (screenshot gebruiker 28-11-2026).
   - [ ] `sensor.lynk_co_01_battery_level` opnieuw zoeken zonder overgenomen checkbox `[ ]` vóór de naam; derde screenshot toont nog geen resultaat.
