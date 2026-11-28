@@ -37,6 +37,10 @@ ha core restart
 - [ ] Controleren of de aanmeldlink ook zichtbaar is in de HA-gebruikersinterface (JSON bevat hem, weergave nog niet bevestigd).
 - [x] Herautorisatie via de bijpassende link is gelukt (gebruiker bevestigd met 'yes! gelukt!!!'); **geen codes of tokens in de checklist vastgelegd**.
 - [ ] Sensoren, laden en dashboard opnieuw gecontroleerd.
+  - [x] `sensor.lynk_co_01_charging_status` beschikbaar: `ready_to_charge` (screenshot gebruiker 28-11-2026).
+  - [x] `device_tracker.lynk_co_01_location` beschikbaar: `home` (screenshot gebruiker 28-11-2026).
+  - [ ] `sensor.lynk_co_01_battery_level` opnieuw zoeken zonder overgenomen checkbox `[ ]` vóór de naam; derde screenshot toont nog geen resultaat.
+  - [ ] Actualiteit van data, dashboard en voertuigbediening nog valideren.
 - [ ] Oorzaak onverwachte herauth later via gefilterde logs onderzocht.
 
 **Belangrijk:** Beta.6 lost alleen het ontbreken van de aanmeldlink op; het bewijs dat de originele token-refresh goed werkt in jouw account moet nog uit de praktijk komen.
