@@ -35,7 +35,7 @@ ha core restart
 - [x] HA herstart na installatie beta.6 (gebruiker bevestigd 28 november 2026); aanmeldscherm nog niet gecontroleerd.
 - [x] Beta.6 levert de bijpassende `auth_url` op stap `paste_redirect` in Home Assistant-configflow (`description_placeholders.auth_url` bevestigd door gebruiker, 28 november 2026).
 - [ ] Controleren of de aanmeldlink ook zichtbaar is in de HA-gebruikersinterface (JSON bevat hem, weergave nog niet bevestigd).
-- [ ] Aangemeld via die link; **deel geen code of URL met tokens**.
+- [x] Herautorisatie via de bijpassende link is gelukt (gebruiker bevestigd met 'yes! gelukt!!!'); **geen codes of tokens in de checklist vastgelegd**.
 - [ ] Sensoren, laden en dashboard opnieuw gecontroleerd.
 - [ ] Oorzaak onverwachte herauth later via gefilterde logs onderzocht.
 
