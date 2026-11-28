@@ -33,7 +33,8 @@ ha core restart
 - [x] Alle 13 offline regressietests geslaagd op Home Assistant (terminaluitvoer 24 november 2026).
 - [x] `--apply` uitgevoerd: beta.6 geplaatst; 13/13 offline tests en Home Assistant-configuratiecheck vóór én na plaatsing geslaagd (gebruikersuitvoer 28 november 2026). Back-up: `/config/backups/lynkco-before-beta6-20261128-195112`. De herstart en praktijktests zijn nog open.
 - [x] HA herstart na installatie beta.6 (gebruiker bevestigd 28 november 2026); aanmeldscherm nog niet gecontroleerd.
-- [ ] *Plak omleidings-URL* toont nu bijpassende Lynk-aanmeldlink.
+- [x] Beta.6 levert de bijpassende `auth_url` op stap `paste_redirect` in Home Assistant-configflow (`description_placeholders.auth_url` bevestigd door gebruiker, 28 november 2026).
+- [ ] Controleren of de aanmeldlink ook zichtbaar is in de HA-gebruikersinterface (JSON bevat hem, weergave nog niet bevestigd).
 - [ ] Aangemeld via die link; **deel geen code of URL met tokens**.
 - [ ] Sensoren, laden en dashboard opnieuw gecontroleerd.
 - [ ] Oorzaak onverwachte herauth later via gefilterde logs onderzocht.
